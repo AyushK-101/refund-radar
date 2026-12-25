@@ -1,0 +1,1505 @@
+{
+  "disclaimer": "Synthetic evidence derived from UCI cancellation rows; no actual bank credits, emails, or refund outcomes are observed.",
+  "cases": [
+    {
+      "id": "SYN-0001",
+      "source": {
+        "invoice": "C536379",
+        "description": "Discount",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 288750
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0001-DEBIT",
+        "cancellationEmailId": "SYN-0001-EMAIL",
+        "expectedRefundPaise": 288750,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0002",
+      "source": {
+        "invoice": "C536383",
+        "description": "SET OF 3 COLOURED  FLYING DUCKS",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 48825
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0002-DEBIT",
+        "cancellationEmailId": "SYN-0002-EMAIL",
+        "expectedRefundPaise": 48825,
+        "receivedCreditPaise": 48825
+      }
+    },
+    {
+      "id": "SYN-0003",
+      "source": {
+        "invoice": "C536391",
+        "description": "PLASTERS IN TIN CIRCUS PARADE ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 207900
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0003-DEBIT",
+        "cancellationEmailId": "SYN-0003-EMAIL",
+        "expectedRefundPaise": 207900,
+        "receivedCreditPaise": 103950
+      }
+    },
+    {
+      "id": "SYN-0004",
+      "source": {
+        "invoice": "C536391",
+        "description": "PACK OF 12 PINK PAISLEY TISSUES ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 73080
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0004-DEBIT",
+        "cancellationEmailId": "SYN-0004-EMAIL",
+        "expectedRefundPaise": 73080,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0005",
+      "source": {
+        "invoice": "C536391",
+        "description": "PACK OF 12 BLUE PAISLEY TISSUES ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 73080
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0005-DEBIT",
+        "cancellationEmailId": "SYN-0005-EMAIL",
+        "expectedRefundPaise": 73080,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0006",
+      "source": {
+        "invoice": "C536391",
+        "description": "PACK OF 12 RED RETROSPOT TISSUES ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 73080
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0006-DEBIT",
+        "cancellationEmailId": "SYN-0006-EMAIL",
+        "expectedRefundPaise": 73080,
+        "receivedCreditPaise": 73080
+      }
+    },
+    {
+      "id": "SYN-0007",
+      "source": {
+        "invoice": "C536391",
+        "description": "CHICK GREY HOT WATER BOTTLE",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 434700
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0007-DEBIT",
+        "cancellationEmailId": "SYN-0007-EMAIL",
+        "expectedRefundPaise": 434700,
+        "receivedCreditPaise": 217350
+      }
+    },
+    {
+      "id": "SYN-0008",
+      "source": {
+        "invoice": "C536391",
+        "description": "PLASTERS IN TIN VINTAGE PAISLEY ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 207900
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0008-DEBIT",
+        "cancellationEmailId": "SYN-0008-EMAIL",
+        "expectedRefundPaise": 207900,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0009",
+      "source": {
+        "invoice": "C536391",
+        "description": "PLASTERS IN TIN SKULLS",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 415800
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0009-DEBIT",
+        "cancellationEmailId": "SYN-0009-EMAIL",
+        "expectedRefundPaise": 415800,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0010",
+      "source": {
+        "invoice": "C536506",
+        "description": "JAM MAKING SET WITH JARS",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 267750
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0010-DEBIT",
+        "cancellationEmailId": "SYN-0010-EMAIL",
+        "expectedRefundPaise": 267750,
+        "receivedCreditPaise": 267750
+      }
+    },
+    {
+      "id": "SYN-0011",
+      "source": {
+        "invoice": "C536543",
+        "description": "HAND WARMER RED RETROSPOT",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 22050
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0011-DEBIT",
+        "cancellationEmailId": "SYN-0011-EMAIL",
+        "expectedRefundPaise": 22050,
+        "receivedCreditPaise": 11025
+      }
+    },
+    {
+      "id": "SYN-0012",
+      "source": {
+        "invoice": "C536543",
+        "description": "CHARLOTTE BAG SUKI DESIGN",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 17850
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0012-DEBIT",
+        "cancellationEmailId": "SYN-0012-EMAIL",
+        "expectedRefundPaise": 17850,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0013",
+      "source": {
+        "invoice": "C536548",
+        "description": "3 HOOK HANGER MAGIC GARDEN",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 81900
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0013-DEBIT",
+        "cancellationEmailId": "SYN-0013-EMAIL",
+        "expectedRefundPaise": 81900,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0014",
+      "source": {
+        "invoice": "C536548",
+        "description": "5 HOOK HANGER MAGIC TOADSTOOL",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 86625
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0014-DEBIT",
+        "cancellationEmailId": "SYN-0014-EMAIL",
+        "expectedRefundPaise": 86625,
+        "receivedCreditPaise": 86625
+      }
+    },
+    {
+      "id": "SYN-0015",
+      "source": {
+        "invoice": "C536548",
+        "description": "SET/5 RED RETROSPOT LID GLASS BOWLS",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 30975
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0015-DEBIT",
+        "cancellationEmailId": "SYN-0015-EMAIL",
+        "expectedRefundPaise": 30975,
+        "receivedCreditPaise": 15487
+      }
+    },
+    {
+      "id": "SYN-0016",
+      "source": {
+        "invoice": "C536548",
+        "description": "SET OF SALT AND PEPPER TOADSTOOLS",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 91875
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0016-DEBIT",
+        "cancellationEmailId": "SYN-0016-EMAIL",
+        "expectedRefundPaise": 91875,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0017",
+      "source": {
+        "invoice": "C536548",
+        "description": "DELUXE SEWING KIT ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 62475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0017-DEBIT",
+        "cancellationEmailId": "SYN-0017-EMAIL",
+        "expectedRefundPaise": 62475,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0018",
+      "source": {
+        "invoice": "C536548",
+        "description": "TRIPLE PHOTO FRAME CORNICE ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 208950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0018-DEBIT",
+        "cancellationEmailId": "SYN-0018-EMAIL",
+        "expectedRefundPaise": 208950,
+        "receivedCreditPaise": 208950
+      }
+    },
+    {
+      "id": "SYN-0019",
+      "source": {
+        "invoice": "C536548",
+        "description": "RETROSPOT PARTY BAG + STICKER SET",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 17325
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0019-DEBIT",
+        "cancellationEmailId": "SYN-0019-EMAIL",
+        "expectedRefundPaise": 17325,
+        "receivedCreditPaise": 8662
+      }
+    },
+    {
+      "id": "SYN-0020",
+      "source": {
+        "invoice": "C536548",
+        "description": "HOOK, 1 HANGER ,MAGIC GARDEN",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 17850
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0020-DEBIT",
+        "cancellationEmailId": "SYN-0020-EMAIL",
+        "expectedRefundPaise": 17850,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0021",
+      "source": {
+        "invoice": "C536548",
+        "description": "6 RIBBONS RUSTIC CHARM",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 103950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0021-DEBIT",
+        "cancellationEmailId": "SYN-0021-EMAIL",
+        "expectedRefundPaise": 103950,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0022",
+      "source": {
+        "invoice": "C536548",
+        "description": "CIRCUS PARADE LUNCH BOX ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 20475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0022-DEBIT",
+        "cancellationEmailId": "SYN-0022-EMAIL",
+        "expectedRefundPaise": 20475,
+        "receivedCreditPaise": 20475
+      }
+    },
+    {
+      "id": "SYN-0023",
+      "source": {
+        "invoice": "C536548",
+        "description": "ORGANISER WOOD ANTIQUE WHITE ",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 178500
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0023-DEBIT",
+        "cancellationEmailId": "SYN-0023-EMAIL",
+        "expectedRefundPaise": 178500,
+        "receivedCreditPaise": 89250
+      }
+    },
+    {
+      "id": "SYN-0024",
+      "source": {
+        "invoice": "C536548",
+        "description": "RED SPOTTY BISCUIT TIN",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 118125
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0024-DEBIT",
+        "cancellationEmailId": "SYN-0024-EMAIL",
+        "expectedRefundPaise": 118125,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0025",
+      "source": {
+        "invoice": "C536548",
+        "description": "PORCELAIN HANGING BELL SMALL",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 15225
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0025-DEBIT",
+        "cancellationEmailId": "SYN-0025-EMAIL",
+        "expectedRefundPaise": 15225,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0026",
+      "source": {
+        "invoice": "C536548",
+        "description": "ADVENT CALENDAR GINGHAM SACK",
+        "cancellationDate": "2010-12-01",
+        "illustrativeAmountPaise": 249900
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0026-DEBIT",
+        "cancellationEmailId": "SYN-0026-EMAIL",
+        "expectedRefundPaise": 249900,
+        "receivedCreditPaise": 249900
+      }
+    },
+    {
+      "id": "SYN-0027",
+      "source": {
+        "invoice": "C536606",
+        "description": "SET/5 RED RETROSPOT LID GLASS BOWLS",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 61950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0027-DEBIT",
+        "cancellationEmailId": "SYN-0027-EMAIL",
+        "expectedRefundPaise": 61950,
+        "receivedCreditPaise": 30975
+      }
+    },
+    {
+      "id": "SYN-0028",
+      "source": {
+        "invoice": "C536622",
+        "description": "SET 7 BABUSHKA NESTING BOXES",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 178500
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0028-DEBIT",
+        "cancellationEmailId": "SYN-0028-EMAIL",
+        "expectedRefundPaise": 178500,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0029",
+      "source": {
+        "invoice": "C536625",
+        "description": "3 TIER CAKE TIN GREEN AND CREAM",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 313950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0029-DEBIT",
+        "cancellationEmailId": "SYN-0029-EMAIL",
+        "expectedRefundPaise": 313950,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0030",
+      "source": {
+        "invoice": "C536642",
+        "description": "MIRRORED DISCO BALL ",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 62475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0030-DEBIT",
+        "cancellationEmailId": "SYN-0030-EMAIL",
+        "expectedRefundPaise": 62475,
+        "receivedCreditPaise": 62475
+      }
+    },
+    {
+      "id": "SYN-0031",
+      "source": {
+        "invoice": "C536734",
+        "description": "LIGHT GARLAND BUTTERFILES PINK",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 178500
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0031-DEBIT",
+        "cancellationEmailId": "SYN-0031-EMAIL",
+        "expectedRefundPaise": 178500,
+        "receivedCreditPaise": 89250
+      }
+    },
+    {
+      "id": "SYN-0032",
+      "source": {
+        "invoice": "C536734",
+        "description": "15CM CHRISTMAS GLASS BALL 20 LIGHTS",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 83475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0032-DEBIT",
+        "cancellationEmailId": "SYN-0032-EMAIL",
+        "expectedRefundPaise": 83475,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0033",
+      "source": {
+        "invoice": "C536737",
+        "description": "ANTIQUE GLASS DRESSING TABLE POT",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 61950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0033-DEBIT",
+        "cancellationEmailId": "SYN-0033-EMAIL",
+        "expectedRefundPaise": 61950,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0034",
+      "source": {
+        "invoice": "C536757",
+        "description": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 2948400
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0034-DEBIT",
+        "cancellationEmailId": "SYN-0034-EMAIL",
+        "expectedRefundPaise": 2948400,
+        "receivedCreditPaise": 2948400
+      }
+    },
+    {
+      "id": "SYN-0035",
+      "source": {
+        "invoice": "C536758",
+        "description": "SMALL GLASS HEART TRINKET POT",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 22050
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0035-DEBIT",
+        "cancellationEmailId": "SYN-0035-EMAIL",
+        "expectedRefundPaise": 22050,
+        "receivedCreditPaise": 11025
+      }
+    },
+    {
+      "id": "SYN-0036",
+      "source": {
+        "invoice": "C536760",
+        "description": "PINK OWL SOFT TOY",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 30975
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0036-DEBIT",
+        "cancellationEmailId": "SYN-0036-EMAIL",
+        "expectedRefundPaise": 30975,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0037",
+      "source": {
+        "invoice": "C536760",
+        "description": "FELTCRAFT DOLL MOLLY",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 92925
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0037-DEBIT",
+        "cancellationEmailId": "SYN-0037-EMAIL",
+        "expectedRefundPaise": 92925,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0038",
+      "source": {
+        "invoice": "C536807",
+        "description": "PICNIC BASKET WICKER LARGE",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 208950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0038-DEBIT",
+        "cancellationEmailId": "SYN-0038-EMAIL",
+        "expectedRefundPaise": 208950,
+        "receivedCreditPaise": 208950
+      }
+    },
+    {
+      "id": "SYN-0039",
+      "source": {
+        "invoice": "C536807",
+        "description": "GLASS CLOCHE SMALL",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 41475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0039-DEBIT",
+        "cancellationEmailId": "SYN-0039-EMAIL",
+        "expectedRefundPaise": 41475,
+        "receivedCreditPaise": 20737
+      }
+    },
+    {
+      "id": "SYN-0040",
+      "source": {
+        "invoice": "C536812",
+        "description": "WOODEN STAR CHRISTMAS SCANDINAVIAN",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 321300
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0040-DEBIT",
+        "cancellationEmailId": "SYN-0040-EMAIL",
+        "expectedRefundPaise": 321300,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0041",
+      "source": {
+        "invoice": "C536812",
+        "description": "HEART WOODEN CHRISTMAS DECORATION",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 1451520
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0041-DEBIT",
+        "cancellationEmailId": "SYN-0041-EMAIL",
+        "expectedRefundPaise": 1451520,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0042",
+      "source": {
+        "invoice": "C536812",
+        "description": "CHRISTMAS GINGHAM STAR",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 1088640
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0042-DEBIT",
+        "cancellationEmailId": "SYN-0042-EMAIL",
+        "expectedRefundPaise": 1088640,
+        "receivedCreditPaise": 1088640
+      }
+    },
+    {
+      "id": "SYN-0043",
+      "source": {
+        "invoice": "C536812",
+        "description": "CHRISTMAS GINGHAM HEART",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 1088640
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0043-DEBIT",
+        "cancellationEmailId": "SYN-0043-EMAIL",
+        "expectedRefundPaise": 1088640,
+        "receivedCreditPaise": 544320
+      }
+    },
+    {
+      "id": "SYN-0044",
+      "source": {
+        "invoice": "C536812",
+        "description": "CARD HOLDER GINGHAM HEART",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 4233600
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0044-DEBIT",
+        "cancellationEmailId": "SYN-0044-EMAIL",
+        "expectedRefundPaise": 4233600,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0045",
+      "source": {
+        "invoice": "C536812",
+        "description": "PARTY CONE CHRISTMAS DECORATION ",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 1088640
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0045-DEBIT",
+        "cancellationEmailId": "SYN-0045-EMAIL",
+        "expectedRefundPaise": 1088640,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0046",
+      "source": {
+        "invoice": "C536814",
+        "description": "RED RETROSPOT TRADITIONAL TEAPOT ",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 166950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0046-DEBIT",
+        "cancellationEmailId": "SYN-0046-EMAIL",
+        "expectedRefundPaise": 166950,
+        "receivedCreditPaise": 166950
+      }
+    },
+    {
+      "id": "SYN-0047",
+      "source": {
+        "invoice": "C536814",
+        "description": "IVORY PILLAR CANDLE SILVER FLOCK",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 185850
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0047-DEBIT",
+        "cancellationEmailId": "SYN-0047-EMAIL",
+        "expectedRefundPaise": 185850,
+        "receivedCreditPaise": 92925
+      }
+    },
+    {
+      "id": "SYN-0048",
+      "source": {
+        "invoice": "C536814",
+        "description": "CREAM SWEETHEART MINI CHEST",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 267750
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0048-DEBIT",
+        "cancellationEmailId": "SYN-0048-EMAIL",
+        "expectedRefundPaise": 267750,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0049",
+      "source": {
+        "invoice": "C536814",
+        "description": "KINGS CHOICE GIANT TUBE MATCHES",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 321300
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0049-DEBIT",
+        "cancellationEmailId": "SYN-0049-EMAIL",
+        "expectedRefundPaise": 321300,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0050",
+      "source": {
+        "invoice": "C536814",
+        "description": "VICTORIAN SEWING BOX LARGE",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 133875
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0050-DEBIT",
+        "cancellationEmailId": "SYN-0050-EMAIL",
+        "expectedRefundPaise": 133875,
+        "receivedCreditPaise": 133875
+      }
+    },
+    {
+      "id": "SYN-0051",
+      "source": {
+        "invoice": "C536815",
+        "description": "CACTI T-LIGHT CANDLES",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 4410
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0051-DEBIT",
+        "cancellationEmailId": "SYN-0051-EMAIL",
+        "expectedRefundPaise": 4410,
+        "receivedCreditPaise": 2205
+      }
+    },
+    {
+      "id": "SYN-0052",
+      "source": {
+        "invoice": "C536815",
+        "description": "VICTORIAN GLASS HANGING T-LIGHT",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 13125
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0052-DEBIT",
+        "cancellationEmailId": "SYN-0052-EMAIL",
+        "expectedRefundPaise": 13125,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0053",
+      "source": {
+        "invoice": "C536816",
+        "description": "SILVER FISHING GNOME ",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 145950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0053-DEBIT",
+        "cancellationEmailId": "SYN-0053-EMAIL",
+        "expectedRefundPaise": 145950,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0054",
+      "source": {
+        "invoice": "C536817",
+        "description": "GREEN CHRISTMAS TREE CARD HOLDER",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 44625
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0054-DEBIT",
+        "cancellationEmailId": "SYN-0054-EMAIL",
+        "expectedRefundPaise": 44625,
+        "receivedCreditPaise": 44625
+      }
+    },
+    {
+      "id": "SYN-0055",
+      "source": {
+        "invoice": "C536817",
+        "description": "COLOUR GLASS. STAR T-LIGHT HOLDER",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 34125
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0055-DEBIT",
+        "cancellationEmailId": "SYN-0055-EMAIL",
+        "expectedRefundPaise": 34125,
+        "receivedCreditPaise": 17062
+      }
+    },
+    {
+      "id": "SYN-0056",
+      "source": {
+        "invoice": "C536818",
+        "description": "ANTIQUE SILVER TEA GLASS ENGRAVED",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 13125
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0056-DEBIT",
+        "cancellationEmailId": "SYN-0056-EMAIL",
+        "expectedRefundPaise": 13125,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0057",
+      "source": {
+        "invoice": "C536820",
+        "description": "NUMBER TILE COTTAGE GARDEN 9",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 20475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0057-DEBIT",
+        "cancellationEmailId": "SYN-0057-EMAIL",
+        "expectedRefundPaise": 20475,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0058",
+      "source": {
+        "invoice": "C536820",
+        "description": "NUMBER TILE COTTAGE GARDEN 1",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 20475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0058-DEBIT",
+        "cancellationEmailId": "SYN-0058-EMAIL",
+        "expectedRefundPaise": 20475,
+        "receivedCreditPaise": 20475
+      }
+    },
+    {
+      "id": "SYN-0059",
+      "source": {
+        "invoice": "C536820",
+        "description": "NUMBER TILE COTTAGE GARDEN No",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 22050
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0059-DEBIT",
+        "cancellationEmailId": "SYN-0059-EMAIL",
+        "expectedRefundPaise": 22050,
+        "receivedCreditPaise": 11025
+      }
+    },
+    {
+      "id": "SYN-0060",
+      "source": {
+        "invoice": "C536820",
+        "description": "RED RETROSPOT CAKE STAND",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 114975
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0060-DEBIT",
+        "cancellationEmailId": "SYN-0060-EMAIL",
+        "expectedRefundPaise": 114975,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0061",
+      "source": {
+        "invoice": "C536822",
+        "description": "BREAD BIN DINER STYLE IVORY",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 355950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0061-DEBIT",
+        "cancellationEmailId": "SYN-0061-EMAIL",
+        "expectedRefundPaise": 355950,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0062",
+      "source": {
+        "invoice": "C536822",
+        "description": "SET/3 RED GINGHAM ROSE STORAGE BOX",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 39375
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0062-DEBIT",
+        "cancellationEmailId": "SYN-0062-EMAIL",
+        "expectedRefundPaise": 39375,
+        "receivedCreditPaise": 39375
+      }
+    },
+    {
+      "id": "SYN-0063",
+      "source": {
+        "invoice": "C536825",
+        "description": "BAKING SET SPACEBOY DESIGN",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 51975
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0063-DEBIT",
+        "cancellationEmailId": "SYN-0063-EMAIL",
+        "expectedRefundPaise": 51975,
+        "receivedCreditPaise": 25987
+      }
+    },
+    {
+      "id": "SYN-0064",
+      "source": {
+        "invoice": "C536825",
+        "description": "SMALL POPCORN HOLDER",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 17850
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0064-DEBIT",
+        "cancellationEmailId": "SYN-0064-EMAIL",
+        "expectedRefundPaise": 17850,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0065",
+      "source": {
+        "invoice": "C536826",
+        "description": "SET OF 3 BLACK FLYING DUCKS",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 97650
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0065-DEBIT",
+        "cancellationEmailId": "SYN-0065-EMAIL",
+        "expectedRefundPaise": 97650,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0066",
+      "source": {
+        "invoice": "C536826",
+        "description": "SET OF 3 BLACK FLYING DUCKS",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 146475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0066-DEBIT",
+        "cancellationEmailId": "SYN-0066-EMAIL",
+        "expectedRefundPaise": 146475,
+        "receivedCreditPaise": 146475
+      }
+    },
+    {
+      "id": "SYN-0067",
+      "source": {
+        "invoice": "C536827",
+        "description": "RED RETROSPOT TRADITIONAL TEAPOT ",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 218925
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0067-DEBIT",
+        "cancellationEmailId": "SYN-0067-EMAIL",
+        "expectedRefundPaise": 218925,
+        "receivedCreditPaise": 109462
+      }
+    },
+    {
+      "id": "SYN-0068",
+      "source": {
+        "invoice": "C536828",
+        "description": "BROCANTE SHELF WITH HOOKS",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 112875
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0068-DEBIT",
+        "cancellationEmailId": "SYN-0068-EMAIL",
+        "expectedRefundPaise": 112875,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0069",
+      "source": {
+        "invoice": "C536828",
+        "description": "ANTIQUE SILVER TEA GLASS ETCHED",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 39375
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0069-DEBIT",
+        "cancellationEmailId": "SYN-0069-EMAIL",
+        "expectedRefundPaise": 39375,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0070",
+      "source": {
+        "invoice": "C536829",
+        "description": "COLOUR GLASS. STAR T-LIGHT HOLDER",
+        "cancellationDate": "2010-12-02",
+        "illustrativeAmountPaise": 34125
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0070-DEBIT",
+        "cancellationEmailId": "SYN-0070-EMAIL",
+        "expectedRefundPaise": 34125,
+        "receivedCreditPaise": 34125
+      }
+    },
+    {
+      "id": "SYN-0071",
+      "source": {
+        "invoice": "C536850",
+        "description": "CHRISTMAS LIGHTS 10 SANTAS ",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 3855600
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0071-DEBIT",
+        "cancellationEmailId": "SYN-0071-EMAIL",
+        "expectedRefundPaise": 3855600,
+        "receivedCreditPaise": 1927800
+      }
+    },
+    {
+      "id": "SYN-0072",
+      "source": {
+        "invoice": "C536850",
+        "description": "DOORMAT MERRY CHRISTMAS RED ",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 3543750
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0072-DEBIT",
+        "cancellationEmailId": "SYN-0072-EMAIL",
+        "expectedRefundPaise": 3543750,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0073",
+      "source": {
+        "invoice": "C536850",
+        "description": "CARDHOLDER GINGHAM CHRISTMAS TREE",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 1338750
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0073-DEBIT",
+        "cancellationEmailId": "SYN-0073-EMAIL",
+        "expectedRefundPaise": 1338750,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0074",
+      "source": {
+        "invoice": "C536850",
+        "description": "ADVENT CALENDAR GINGHAM SACK",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 2494800
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0074-DEBIT",
+        "cancellationEmailId": "SYN-0074-EMAIL",
+        "expectedRefundPaise": 2494800,
+        "receivedCreditPaise": 2494800
+      }
+    },
+    {
+      "id": "SYN-0075",
+      "source": {
+        "invoice": "C536850",
+        "description": "RED STAR CARD HOLDER",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 1285200
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0075-DEBIT",
+        "cancellationEmailId": "SYN-0075-EMAIL",
+        "expectedRefundPaise": 1285200,
+        "receivedCreditPaise": 642600
+      }
+    },
+    {
+      "id": "SYN-0076",
+      "source": {
+        "invoice": "C536853",
+        "description": "CLASSICAL ROSE SMALL VASE",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 26775
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0076-DEBIT",
+        "cancellationEmailId": "SYN-0076-EMAIL",
+        "expectedRefundPaise": 26775,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0077",
+      "source": {
+        "invoice": "C536854",
+        "description": "3 HEARTS HANGING DECORATION RUSTIC",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 30975
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0077-DEBIT",
+        "cancellationEmailId": "SYN-0077-EMAIL",
+        "expectedRefundPaise": 30975,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0078",
+      "source": {
+        "invoice": "C536854",
+        "description": "CHRISTMAS METAL POSTCARD WITH BELLS",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 13125
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0078-DEBIT",
+        "cancellationEmailId": "SYN-0078-EMAIL",
+        "expectedRefundPaise": 13125,
+        "receivedCreditPaise": 13125
+      }
+    },
+    {
+      "id": "SYN-0079",
+      "source": {
+        "invoice": "C536854",
+        "description": "SAVE THE PLANET MUG",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 13125
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0079-DEBIT",
+        "cancellationEmailId": "SYN-0079-EMAIL",
+        "expectedRefundPaise": 13125,
+        "receivedCreditPaise": 6562
+      }
+    },
+    {
+      "id": "SYN-0080",
+      "source": {
+        "invoice": "C536855",
+        "description": "RED RETROSPOT TRADITIONAL TEAPOT ",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 333900
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0080-DEBIT",
+        "cancellationEmailId": "SYN-0080-EMAIL",
+        "expectedRefundPaise": 333900,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0081",
+      "source": {
+        "invoice": "C536978",
+        "description": "SWEETHEART CAKESTAND 3 TIER",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 104475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0081-DEBIT",
+        "cancellationEmailId": "SYN-0081-EMAIL",
+        "expectedRefundPaise": 104475,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0082",
+      "source": {
+        "invoice": "C536979",
+        "description": "BEACH HUT KEY CABINET",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 39375
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0082-DEBIT",
+        "cancellationEmailId": "SYN-0082-EMAIL",
+        "expectedRefundPaise": 39375,
+        "receivedCreditPaise": 39375
+      }
+    },
+    {
+      "id": "SYN-0083",
+      "source": {
+        "invoice": "C536979",
+        "description": "DOLLY GIRL LUNCH BOX",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 20475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0083-DEBIT",
+        "cancellationEmailId": "SYN-0083-EMAIL",
+        "expectedRefundPaise": 20475,
+        "receivedCreditPaise": 10237
+      }
+    },
+    {
+      "id": "SYN-0084",
+      "source": {
+        "invoice": "C537024",
+        "description": "HANGING BAUBLE T-LIGHT HOLDER SMALL",
+        "cancellationDate": "2010-12-03",
+        "illustrativeAmountPaise": 793800
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0084-DEBIT",
+        "cancellationEmailId": "SYN-0084-EMAIL",
+        "expectedRefundPaise": 793800,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0085",
+      "source": {
+        "invoice": "C537039",
+        "description": "CREAM SWEETHEART EGG HOLDER",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 51975
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0085-DEBIT",
+        "cancellationEmailId": "SYN-0085-EMAIL",
+        "expectedRefundPaise": 51975,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0086",
+      "source": {
+        "invoice": "C537039",
+        "description": "FORKED CACTUS CANDLE",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 30975
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0086-DEBIT",
+        "cancellationEmailId": "SYN-0086-EMAIL",
+        "expectedRefundPaise": 30975,
+        "receivedCreditPaise": 30975
+      }
+    },
+    {
+      "id": "SYN-0087",
+      "source": {
+        "invoice": "C537039",
+        "description": "CACTI T-LIGHT CANDLES",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 4410
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0087-DEBIT",
+        "cancellationEmailId": "SYN-0087-EMAIL",
+        "expectedRefundPaise": 4410,
+        "receivedCreditPaise": 2205
+      }
+    },
+    {
+      "id": "SYN-0088",
+      "source": {
+        "invoice": "C537043",
+        "description": "METAL MERRY CHRISTMAS WREATH",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 122850
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0088-DEBIT",
+        "cancellationEmailId": "SYN-0088-EMAIL",
+        "expectedRefundPaise": 122850,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0089",
+      "source": {
+        "invoice": "C537043",
+        "description": "ASSTD DESIGN RACING CAR PEN",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 17745
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0089-DEBIT",
+        "cancellationEmailId": "SYN-0089-EMAIL",
+        "expectedRefundPaise": 17745,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0090",
+      "source": {
+        "invoice": "C537132",
+        "description": "BROCANTE COAT RACK",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 178500
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0090-DEBIT",
+        "cancellationEmailId": "SYN-0090-EMAIL",
+        "expectedRefundPaise": 178500,
+        "receivedCreditPaise": 178500
+      }
+    },
+    {
+      "id": "SYN-0091",
+      "source": {
+        "invoice": "C537132",
+        "description": "CAKE STAND VICTORIAN FILIGREE LARGE",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 89250
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0091-DEBIT",
+        "cancellationEmailId": "SYN-0091-EMAIL",
+        "expectedRefundPaise": 89250,
+        "receivedCreditPaise": 44625
+      }
+    },
+    {
+      "id": "SYN-0092",
+      "source": {
+        "invoice": "C537132",
+        "description": "PINK GLASS CANDLEHOLDER",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 61950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0092-DEBIT",
+        "cancellationEmailId": "SYN-0092-EMAIL",
+        "expectedRefundPaise": 61950,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0093",
+      "source": {
+        "invoice": "C537132",
+        "description": "CHEST 7 DRAWER MA CAMPAGNE",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 460950
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0093-DEBIT",
+        "cancellationEmailId": "SYN-0093-EMAIL",
+        "expectedRefundPaise": 460950,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0094",
+      "source": {
+        "invoice": "C537132",
+        "description": "CHALKBOARD KITCHEN ORGANISER",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 1843800
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0094-DEBIT",
+        "cancellationEmailId": "SYN-0094-EMAIL",
+        "expectedRefundPaise": 1843800,
+        "receivedCreditPaise": 1843800
+      }
+    },
+    {
+      "id": "SYN-0095",
+      "source": {
+        "invoice": "C537132",
+        "description": "CUPBOARD 3 DRAWER MA CAMPAGNE",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 401625
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0095-DEBIT",
+        "cancellationEmailId": "SYN-0095-EMAIL",
+        "expectedRefundPaise": 401625,
+        "receivedCreditPaise": 200812
+      }
+    },
+    {
+      "id": "SYN-0096",
+      "source": {
+        "invoice": "C537143",
+        "description": "DOORMAT RED RETROSPOT",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 83475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0096-DEBIT",
+        "cancellationEmailId": "SYN-0096-EMAIL",
+        "expectedRefundPaise": 83475,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0097",
+      "source": {
+        "invoice": "C537157",
+        "description": "FOLKART STAR CHRISTMAS DECORATIONS",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 315000
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0097-DEBIT",
+        "cancellationEmailId": "SYN-0097-EMAIL",
+        "expectedRefundPaise": 315000,
+        "receivedCreditPaise": 0
+      }
+    },
+    {
+      "id": "SYN-0098",
+      "source": {
+        "invoice": "C537164",
+        "description": "Discount",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 307545
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0098-DEBIT",
+        "cancellationEmailId": "SYN-0098-EMAIL",
+        "expectedRefundPaise": 307545,
+        "receivedCreditPaise": 307545
+      }
+    },
+    {
+      "id": "SYN-0099",
+      "source": {
+        "invoice": "C537203",
+        "description": "CERAMIC CAKE STAND + HANGING CAKES",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 104475
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0099-DEBIT",
+        "cancellationEmailId": "SYN-0099-EMAIL",
+        "expectedRefundPaise": 104475,
+        "receivedCreditPaise": 52237
+      }
+    },
+    {
+      "id": "SYN-0100",
+      "source": {
+        "invoice": "C537203",
+        "description": "WOODLAND STORAGE BOX LARGE ",
+        "cancellationDate": "2010-12-05",
+        "illustrativeAmountPaise": 30975
+      },
+      "syntheticEvidence": {
+        "bankDebitId": "SYN-0100-DEBIT",
+        "cancellationEmailId": "SYN-0100-EMAIL",
+        "expectedRefundPaise": 30975,
+        "receivedCreditPaise": 0
+      }
+    }
+  ]
+}

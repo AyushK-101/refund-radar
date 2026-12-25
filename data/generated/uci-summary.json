@@ -1,0 +1,90 @@
+{
+  "source": "UCI Online Retail",
+  "sourceUrl": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "license": "CC BY 4.0",
+  "currency": "INR",
+  "conversion": "Illustrative fixed assumption: £1 = ₹105; not historical FX",
+  "rows": 541909,
+  "cancellations": 9288,
+  "skipped": 0,
+  "months": [
+    {
+      "month": "2010-12",
+      "salesPaise": 8649334470,
+      "cancellationPaise": 785285760,
+      "rows": 42481
+    },
+    {
+      "month": "2011-01",
+      "salesPaise": 7259327880,
+      "cancellationPaise": 1379325150,
+      "rows": 35147
+    },
+    {
+      "month": "2011-02",
+      "salesPaise": 5498134845,
+      "cancellationPaise": 268477020,
+      "rows": 27707
+    },
+    {
+      "month": "2011-03",
+      "salesPaise": 7535213280,
+      "cancellationPaise": 360908940,
+      "rows": 36748
+    },
+    {
+      "month": "2011-04",
+      "salesPaise": 5646990510,
+      "cancellationPaise": 468315750,
+      "rows": 29916
+    },
+    {
+      "month": "2011-05",
+      "salesPaise": 8090628210,
+      "cancellationPaise": 495626355,
+      "rows": 37030
+    },
+    {
+      "month": "2011-06",
+      "salesPaise": 7998268950,
+      "cancellationPaise": 741476190,
+      "rows": 36874
+    },
+    {
+      "month": "2011-07",
+      "salesPaise": 7551822495,
+      "cancellationPaise": 398171340,
+      "rows": 39518
+    },
+    {
+      "month": "2011-08",
+      "salesPaise": 7738649730,
+      "cancellationPaise": 570504375,
+      "rows": 35284
+    },
+    {
+      "month": "2011-09",
+      "salesPaise": 11115196785,
+      "cancellationPaise": 408476775,
+      "rows": 50226
+    },
+    {
+      "month": "2011-10",
+      "salesPaise": 12127282650,
+      "cancellationPaise": 884883615,
+      "rows": 60742
+    },
+    {
+      "month": "2011-11",
+      "salesPaise": 15849711465,
+      "cancellationPaise": 501270840,
+      "rows": 84711
+    },
+    {
+      "month": "2011-12",
+      "salesPaise": 6707323140,
+      "cancellationPaise": 2153809035,
+      "rows": 25525
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "disclaimer": "Evaluation labels only; never use as inference input.",
+  "cases": [
+    {
+      "id": "SYN-0001",
+      "scenario": "missing",
+      "outstandingPaise": 288750
+    },
+    {
+      "id": "SYN-0002",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0003",
+      "scenario": "partial",
+      "outstandingPaise": 103950
+    },
+    {
+      "id": "SYN-0004",
+      "scenario": "pending",
+      "outstandingPaise": 73080
+    },
+    {
+      "id": "SYN-0005",
+      "scenario": "missing",
+      "outstandingPaise": 73080
+    },
+    {
+      "id": "SYN-0006",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0007",
+      "scenario": "partial",
+      "outstandingPaise": 217350
+    },
+    {
+      "id": "SYN-0008",
+      "scenario": "pending",
+      "outstandingPaise": 207900
+    },
+    {
+      "id": "SYN-0009",
+      "scenario": "missing",
+      "outstandingPaise": 415800
+    },
+    {
+      "id": "SYN-0010",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0011",
+      "scenario": "partial",
+      "outstandingPaise": 11025
+    },
+    {
+      "id": "SYN-0012",
+      "scenario": "pending",
+      "outstandingPaise": 17850
+    },
+    {
+      "id": "SYN-0013",
+      "scenario": "missing",
+      "outstandingPaise": 81900
+    },
+    {
+      "id": "SYN-0014",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0015",
+      "scenario": "partial",
+      "outstandingPaise": 15488
+    },
+    {
+      "id": "SYN-0016",
+      "scenario": "pending",
+      "outstandingPaise": 91875
+    },
+    {
+      "id": "SYN-0017",
+      "scenario": "missing",
+      "outstandingPaise": 62475
+    },
+    {
+      "id": "SYN-0018",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0019",
+      "scenario": "partial",
+      "outstandingPaise": 8663
+    },
+    {
+      "id": "SYN-0020",
+      "scenario": "pending",
+      "outstandingPaise": 17850
+    },
+    {
+      "id": "SYN-0021",
+      "scenario": "missing",
+      "outstandingPaise": 103950
+    },
+    {
+      "id": "SYN-0022",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0023",
+      "scenario": "partial",
+      "outstandingPaise": 89250
+    },
+    {
+      "id": "SYN-0024",
+      "scenario": "pending",
+      "outstandingPaise": 118125
+    },
+    {
+      "id": "SYN-0025",
+      "scenario": "missing",
+      "outstandingPaise": 15225
+    },
+    {
+      "id": "SYN-0026",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0027",
+      "scenario": "partial",
+      "outstandingPaise": 30975
+    },
+    {
+      "id": "SYN-0028",
+      "scenario": "pending",
+      "outstandingPaise": 178500
+    },
+    {
+      "id": "SYN-0029",
+      "scenario": "missing",
+      "outstandingPaise": 313950
+    },
+    {
+      "id": "SYN-0030",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0031",
+      "scenario": "partial",
+      "outstandingPaise": 89250
+    },
+    {
+      "id": "SYN-0032",
+      "scenario": "pending",
+      "outstandingPaise": 83475
+    },
+    {
+      "id": "SYN-0033",
+      "scenario": "missing",
+      "outstandingPaise": 61950
+    },
+    {
+      "id": "SYN-0034",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0035",
+      "scenario": "partial",
+      "outstandingPaise": 11025
+    },
+    {
+      "id": "SYN-0036",
+      "scenario": "pending",
+      "outstandingPaise": 30975
+    },
+    {
+      "id": "SYN-0037",
+      "scenario": "missing",
+      "outstandingPaise": 92925
+    },
+    {
+      "id": "SYN-0038",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0039",
+      "scenario": "partial",
+      "outstandingPaise": 20738
+    },
+    {
+      "id": "SYN-0040",
+      "scenario": "pending",
+      "outstandingPaise": 321300
+    },
+    {
+      "id": "SYN-0041",
+      "scenario": "missing",
+      "outstandingPaise": 1451520
+    },
+    {
+      "id": "SYN-0042",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0043",
+      "scenario": "partial",
+      "outstandingPaise": 544320
+    },
+    {
+      "id": "SYN-0044",
+      "scenario": "pending",
+      "outstandingPaise": 4233600
+    },
+    {
+      "id": "SYN-0045",
+      "scenario": "missing",
+      "outstandingPaise": 1088640
+    },
+    {
+      "id": "SYN-0046",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0047",
+      "scenario": "partial",
+      "outstandingPaise": 92925
+    },
+    {
+      "id": "SYN-0048",
+      "scenario": "pending",
+      "outstandingPaise": 267750
+    },
+    {
+      "id": "SYN-0049",
+      "scenario": "missing",
+      "outstandingPaise": 321300
+    },
+    {
+      "id": "SYN-0050",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0051",
+      "scenario": "partial",
+      "outstandingPaise": 2205
+    },
+    {
+      "id": "SYN-0052",
+      "scenario": "pending",
+      "outstandingPaise": 13125
+    },
+    {
+      "id": "SYN-0053",
+      "scenario": "missing",
+      "outstandingPaise": 145950
+    },
+    {
+      "id": "SYN-0054",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0055",
+      "scenario": "partial",
+      "outstandingPaise": 17063
+    },
+    {
+      "id": "SYN-0056",
+      "scenario": "pending",
+      "outstandingPaise": 13125
+    },
+    {
+      "id": "SYN-0057",
+      "scenario": "missing",
+      "outstandingPaise": 20475
+    },
+    {
+      "id": "SYN-0058",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0059",
+      "scenario": "partial",
+      "outstandingPaise": 11025
+    },
+    {
+      "id": "SYN-0060",
+      "scenario": "pending",
+      "outstandingPaise": 114975
+    },
+    {
+      "id": "SYN-0061",
+      "scenario": "missing",
+      "outstandingPaise": 355950
+    },
+    {
+      "id": "SYN-0062",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0063",
+      "scenario": "partial",
+      "outstandingPaise": 25988
+    },
+    {
+      "id": "SYN-0064",
+      "scenario": "pending",
+      "outstandingPaise": 17850
+    },
+    {
+      "id": "SYN-0065",
+      "scenario": "missing",
+      "outstandingPaise": 97650
+    },
+    {
+      "id": "SYN-0066",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0067",
+      "scenario": "partial",
+      "outstandingPaise": 109463
+    },
+    {
+      "id": "SYN-0068",
+      "scenario": "pending",
+      "outstandingPaise": 112875
+    },
+    {
+      "id": "SYN-0069",
+      "scenario": "missing",
+      "outstandingPaise": 39375
+    },
+    {
+      "id": "SYN-0070",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0071",
+      "scenario": "partial",
+      "outstandingPaise": 1927800
+    },
+    {
+      "id": "SYN-0072",
+      "scenario": "pending",
+      "outstandingPaise": 3543750
+    },
+    {
+      "id": "SYN-0073",
+      "scenario": "missing",
+      "outstandingPaise": 1338750
+    },
+    {
+      "id": "SYN-0074",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0075",
+      "scenario": "partial",
+      "outstandingPaise": 642600
+    },
+    {
+      "id": "SYN-0076",
+      "scenario": "pending",
+      "outstandingPaise": 26775
+    },
+    {
+      "id": "SYN-0077",
+      "scenario": "missing",
+      "outstandingPaise": 30975
+    },
+    {
+      "id": "SYN-0078",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0079",
+      "scenario": "partial",
+      "outstandingPaise": 6563
+    },
+    {
+      "id": "SYN-0080",
+      "scenario": "pending",
+      "outstandingPaise": 333900
+    },
+    {
+      "id": "SYN-0081",
+      "scenario": "missing",
+      "outstandingPaise": 104475
+    },
+    {
+      "id": "SYN-0082",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0083",
+      "scenario": "partial",
+      "outstandingPaise": 10238
+    },
+    {
+      "id": "SYN-0084",
+      "scenario": "pending",
+      "outstandingPaise": 793800
+    },
+    {
+      "id": "SYN-0085",
+      "scenario": "missing",
+      "outstandingPaise": 51975
+    },
+    {
+      "id": "SYN-0086",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0087",
+      "scenario": "partial",
+      "outstandingPaise": 2205
+    },
+    {
+      "id": "SYN-0088",
+      "scenario": "pending",
+      "outstandingPaise": 122850
+    },
+    {
+      "id": "SYN-0089",
+      "scenario": "missing",
+      "outstandingPaise": 17745
+    },
+    {
+      "id": "SYN-0090",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0091",
+      "scenario": "partial",
+      "outstandingPaise": 44625
+    },
+    {
+      "id": "SYN-0092",
+      "scenario": "pending",
+      "outstandingPaise": 61950
+    },
+    {
+      "id": "SYN-0093",
+      "scenario": "missing",
+      "outstandingPaise": 460950
+    },
+    {
+      "id": "SYN-0094",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0095",
+      "scenario": "partial",
+      "outstandingPaise": 200813
+    },
+    {
+      "id": "SYN-0096",
+      "scenario": "pending",
+      "outstandingPaise": 83475
+    },
+    {
+      "id": "SYN-0097",
+      "scenario": "missing",
+      "outstandingPaise": 315000
+    },
+    {
+      "id": "SYN-0098",
+      "scenario": "received",
+      "outstandingPaise": 0
+    },
+    {
+      "id": "SYN-0099",
+      "scenario": "partial",
+      "outstandingPaise": 52238
+    },
+    {
+      "id": "SYN-0100",
+      "scenario": "pending",
+      "outstandingPaise": 30975
+    }
+  ]
+}

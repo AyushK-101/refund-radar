@@ -1,0 +1,11 @@
+node_modules/
+.next/
+backend/.venv/
+__pycache__/
+*.pyc
+.env
+artifacts/
+uci-online-retail.zip
+data/uci/
+data/runtime/
+*.tsbuildinfo

@@ -1,0 +1,2 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+*{box-sizing:border-box} body{margin:0;background:#f7f7f2;color:#13263e;font-family:Arial,Helvetica,sans-serif} button{font:inherit;cursor:pointer} ::selection{background:#bce6db}.grid-bg{background-image:linear-gradient(rgba(19,38,62,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(19,38,62,.035) 1px,transparent 1px);background-size:36px 36px}.card{background:#fff;border:1px solid #e7e9e6;border-radius:18px;box-shadow:0 8px 30px rgba(19,38,62,.05)}
