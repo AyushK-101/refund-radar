@@ -9,7 +9,7 @@ Refund Radar combines UCI retail cancellation records with fictional refund evid
 1. Run the app and open **Try live demo**. The dashboard seeds 100 synthetic investigation cases into a local SQLite database on first use.
 2. Search or filter the queue, open a case, and inspect its expected refund, matched credits, and evidence IDs.
 3. Open the money graph to explore the relationships. Select a case or node to inspect it.
-4. Import structured JSON cases and credits, or import a **credit-only** bank CSV with manually mapped columns. ISO dates and positive INR values are required.
+4. Enter a refund promise manually or import structured JSON cases and credits. Import a **credit-only** bank CSV with manually mapped columns. ISO dates and positive INR values are required.
 5. Download a case-specific PDF, draft and edit a follow-up, or mark a case resolved. Resolution persists locally.
 
 ## Quick start
@@ -27,6 +27,7 @@ Open [http://localhost:3000](http://localhost:3000). To check the project:
 npm test
 npm run benchmark
 npm run build
+npm run test:integration
 ```
 
 The local database is created at `data/runtime/refund-radar.sqlite`, which is ignored by Git. Back it up before removing it. Set `REFUND_RADAR_DATA_DIR` to select a different directory; set `REFUND_RADAR_REFERENCE_DATE` to an ISO date to reproduce deadline calculations. Otherwise the reference date is the current UTC date.
@@ -66,7 +67,7 @@ Built with Next.js, TypeScript, SQLite, React Flow, Recharts and pdf-lib. The UC
 - The PDF uses `INR` text rather than a rupee glyph. The complaint draft is editable and never sent automatically.
 - Uploaded data is stored locally without authentication or encryption. Use fictional data for a public demo; do not expose the local app or its database to the internet.
 - Dependency advisories remain in the spreadsheet import dependency tree. Only process trusted source workbooks. See `npm audit` for current details.
-- Unit tests cover reconciliation rules; full upload-to-report browser and mobile testing has not been completed.
+- Unit tests cover reconciliation rules and CSV parsing. The isolated integration test exercises JSON case import, CSV credit matching, duplicate rejection, PDF generation and resolution; browser and mobile testing has not been completed. The manual-entry form records user-supplied facts and does not verify documents.
 
 ## Résumé description
 

@@ -1,6 +1,8 @@
 # Build progress
 
 ## Completed
+- Added a manual refund-promise form and an isolated integration test for JSON case import, CSV credit matching, duplicate rejection, PDF generation and resolution.
+- Extracted CSV intake validation and added tests for quoted Indian-formatted values, invalid dates, negative amounts, missing columns and malformed grouping.
 - Added a downloadable case-specific PDF report based on computed investigation data and matched credit IDs. The report uses INR text (Helvetica lacks the rupee glyph).
 - Dashboard now exposes the first 10 unmatched credits and the reason each was excluded. Unit tests and TypeScript checks pass; this UI change has not been browser-tested.
 - Added local credit-only CSV intake with explicit column mapping and atomic persistence. This does not infer transaction direction or extract PDFs/emails.
