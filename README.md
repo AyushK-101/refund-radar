@@ -9,7 +9,7 @@ Refund Radar combines UCI retail cancellation records with fictional refund evid
 1. Run the app and open **Try live demo**. The dashboard seeds 100 synthetic investigation cases into a local SQLite database on first use.
 2. Search or filter the queue, open a case, and inspect its expected refund, matched credits, and evidence IDs.
 3. Open the money graph to explore the relationships. Select a case or node to inspect it.
-4. Enter a refund promise manually or import structured JSON cases and credits. Import a **credit-only** bank CSV with manually mapped columns. ISO dates and positive INR values are required.
+4. Extract and review text locally from a PDF, EML or TXT file, then enter a refund promise manually or import structured JSON cases and credits. Import a **credit-only** bank CSV with manually mapped columns. ISO dates and positive INR values are required.
 5. Download a case-specific PDF, draft and edit a follow-up, or mark a case resolved. Resolution persists locally.
 
 ## Quick start
@@ -34,7 +34,7 @@ The local database is created at `data/runtime/refund-radar.sqlite`, which is ig
 
 ## How matching works
 
-Each case contains an expected refund and payment reference. Credits are stored independently. A credit is assigned only when its reference uniquely identifies a case, its date falls between cancellation and the reference date, and it does not exceed the remaining expected amount. A credit is used at most once. Multiple partial credits can be assigned to one case; unmatched and ambiguous credits are not included in credited totals. All monetary calculations use integer paise.
+Each case contains an expected refund and payment reference. Credits are stored independently. A credit is assigned only when its reference uniquely identifies a case, its date falls between cancellation and the reference date, and it does not exceed the remaining expected amount. A credit is used at most once. Multiple partial credits can be assigned to one case; unmatched and ambiguous credits are not included in credited totals. Unmatched credits with an exact outstanding amount and a date within the expected window are shown as suggestions, not matched automatically. All monetary calculations use integer paise.
 
 The dashboard displays amounts requiring review, pending amounts, matched credits and case status counts. The graph illustrates a selected case; dashed relationships represent inferred associations. Status is a decision-support signal, not proof that money was lost or a merchant acted improperly.
 
@@ -62,12 +62,12 @@ Built with Next.js, TypeScript, SQLite, React Flow, Recharts and pdf-lib. The UC
 
 ## Limitations and privacy
 
-- CSV upload accepts credit-only rows; it does not infer transaction direction. PDF invoices and emails are not parsed. JSON cases must be supplied in the documented shape shown in the app.
-- Matching without a unique reference, duplicate-debit detection, ML training, RAG and hosted agents are not implemented. No model accuracy or agent capability is claimed.
+- CSV upload accepts credit-only rows; it does not infer transaction direction. PDF, EML and TXT extraction is a temporary text preview; files and extracted text are not stored, evidence must be manually entered, scanned PDFs need OCR, and email attachments and HTML-only bodies are not parsed. JSON cases must be supplied in the documented shape shown in the app.
+- Automatic matching without a unique reference, duplicate-debit detection, ML training, RAG and hosted agents are not implemented. No model accuracy or agent capability is claimed.
 - The PDF uses `INR` text rather than a rupee glyph. The complaint draft is editable and never sent automatically.
 - Uploaded data is stored locally without authentication or encryption. Use fictional data for a public demo; do not expose the local app or its database to the internet.
 - Dependency advisories remain in the spreadsheet import dependency tree. Only process trusted source workbooks. See `npm audit` for current details.
-- Unit tests cover reconciliation rules and CSV parsing. The isolated integration test exercises JSON case import, CSV credit matching, duplicate rejection, PDF generation and resolution; browser and mobile testing has not been completed. The manual-entry form records user-supplied facts and does not verify documents.
+- Unit tests cover reconciliation rules and CSV parsing. The isolated integration test exercises PDF/EML extraction, JSON case import, CSV credit matching, duplicate rejection, PDF generation and resolution. The dashboard was visually inspected at desktop and 390px mobile viewport; this is not a full browser end-to-end test. The manual-entry form records user-supplied facts and does not verify documents.
 
 ## Résumé description
 
